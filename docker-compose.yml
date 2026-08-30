@@ -1,0 +1,13 @@
+services:
+  multi-agents-app:
+    build: .
+    container_name: multi-agents-autogen
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./memory/chroma_store:/app/memory/chroma_store
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped

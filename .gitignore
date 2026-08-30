@@ -1,0 +1,7 @@
+.env
+config/OAI_CONFIG_LIST
+.venv/
+__pycache__/
+*.pyc
+logs/*.jsonl
+memory/chroma_store/

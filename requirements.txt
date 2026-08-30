@@ -1,0 +1,8 @@
+autogen
+openai
+azure-identity
+python-dotenv
+streamlit
+chromadb
+ddgs
+docker
