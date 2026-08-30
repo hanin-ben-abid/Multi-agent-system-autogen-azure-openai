@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure-OpenAI-0078D4?logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/License-Educational-lightgrey)
+
 # Système Multi-Agents — AutoGen + Azure OpenAI
 
 Prototype (PoC) d'un système multi-agents collaboratifs, développé dans le cadre d'un stage/PFE chez **Smartovate Ltd**. Le système orchestre plusieurs agents spécialisés (Planificateur, Codeur, Réviseur) via le framework **AutoGen**, connectés aux modèles **Azure OpenAI (GPT-5 / GPT-5-mini)**.
